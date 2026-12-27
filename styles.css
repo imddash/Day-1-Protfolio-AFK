@@ -59,3 +59,22 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:.88rem}.foo
 form{display:grid;gap:9px}label{font-size:.9rem;color:var(--muted)}input,textarea{width:100%;background:var(--bg);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:10px;font:inherit}form .btn{margin-top:8px;justify-self:start}.small{font-size:.82rem}
 @media(max-width:760px){.shell{width:calc(100% - 32px)}.nav{flex-wrap:wrap;padding-block:14px;gap:10px}nav{gap:15px}.hero,.section-head,.about,.contact-grid{grid-template-columns:1fr}.hero{gap:28px}.portrait{justify-self:start;max-width:310px}.cards{grid-template-columns:1fr}.section{padding-block:36px}.section-head{gap:3px}.footer-row{flex-wrap:wrap;padding-block:14px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Toolkit */
+.tool-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.tool-card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px}
+.tool-card h3{font-size:1.15rem;color:var(--bright);padding-bottom:14px;border-bottom:1px solid var(--line)}
+.tool-card ul{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:15px}
+.tool-card li{display:flex;align-items:center;gap:12px}
+.tool-card img{flex:none;object-fit:contain;transition:transform .2s ease}
+.tool-card li:hover img{transform:translateY(-3px) rotate(-5deg)}
+.tool-card strong,.tool-card span{display:block}
+.tool-card strong{font-size:.96rem;line-height:1.3}
+.tool-card span{font-size:.78rem;color:var(--muted);line-height:1.45;margin-top:3px}
+@media(max-width:900px){.tool-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.tool-grid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.tool-card img{transition:none}.tool-card li:hover img{transform:none}}
+
+.tool-card .auto-photo{display:block;width:100%;height:125px;object-fit:cover;border-radius:10px;margin-bottom:15px}
+.automotive-card p{color:var(--muted);font-size:.9rem;margin-top:7px}
+.photo-credit{display:inline-block;color:var(--accent);font-size:.72rem;margin-top:8px}
