@@ -1,0 +1,49 @@
+﻿@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+@source "./components";
+.portfolio-glass{
+  background:linear-gradient(140deg,#37304cde,#1a1b2be8);
+  border:1px solid #c6b7ff42;
+  border-radius:20px;
+  box-shadow:inset 0 1px 0 #ffffff20,0 12px 32px #05051055;
+  backdrop-filter:blur(14px);
+  color:#f5f3f8;
+}
+.explorer-bar{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:14px 18px;margin-bottom:22px}
+.explorer-label{font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:#c9bfff;font-weight:650}
+.explorer-toggles{display:flex;gap:5px;flex-wrap:wrap}
+.explorer-toggles button{
+  border:1px solid transparent;border-radius:30px;background:transparent;color:#c4c2d4;
+  padding:7px 14px;font:600 .86rem/1.4 system-ui,sans-serif;cursor:pointer
+}
+.explorer-toggles button[data-pressed]{
+  background:#bdaeff;color:#181427;box-shadow:0 2px 12px #9c84ff35
+}
+.explorer-toggles button:focus-visible{outline:2px solid #e0d8ff;outline-offset:3px}
+.card[hidden]{display:none!important}
+.chart-panel{padding:clamp(16px,3vw,28px);margin:28px 0}
+.chart-panel h2{font-size:1.5rem;margin:0 0 4px}
+.chart-panel p{color:#b1b4c8;font-size:.9rem}
+.chart-panel .explorer-toggles{margin:14px 0}
+.chart-frame{height:240px;min-width:0}
+.chart-frame .recharts-cartesian-axis-tick-value{fill:#b1b4c8;font-size:11px}
+@media(prefers-reduced-motion:reduce){.portfolio-glass *{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+.explorer-shell{border-radius:21px;margin-bottom:22px}
+.explorer-shell .explorer-bar{margin:0;background:linear-gradient(135deg,#302b45,#1b1c2d);border-radius:20px}
+.toolkit-heading-art{width:74px;height:74px;object-fit:contain;align-self:center;justify-self:end}
+.contact-avatar{width:52px;height:52px;border-radius:50%;vertical-align:middle;border:1px solid #bdaeff55}
+.undraw-art{height:240px;display:grid;place-items:center;background:radial-gradient(ellipse,#473b68,#202039)}
+.undraw-art img{height:90%;width:85%;object-fit:contain}
+.chart-panel h2 .mt-4{margin-top:0}
+.chart-panel h2 .text-2xl{font-size:inherit;line-height:inherit;letter-spacing:inherit}
+.chart-panel h2 span{color:#f5f3f8}
+@media(max-width:760px){.toolkit-heading-art{justify-self:start;width:52px;height:52px}}
+
+.toolkit-heading-inner{display:flex;align-items:center;gap:14px}
+
+.chart-frame{height:240px;overflow:hidden}
+.chart-frame > div{width:100%!important;height:100%!important;aspect-ratio:auto!important}
+.chart-frame .recharts-responsive-container{height:100%!important}
+
+.chart-frame .recharts-cartesian-axis text{fill:#b1b4c8!important;font-size:11px}
